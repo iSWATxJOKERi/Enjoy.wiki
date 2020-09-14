@@ -1,0 +1,24 @@
+Enjoy, a YouTube clone, is an online video-sharing platform where users can create accounts, watch/upload/stream videos, leave comments, likes and subscribe on content.
+
+1. Hosting on Heroku (9/21/2020)
+2. New account creation, login, and guest/demo login (9/22/2020)
+•	Users can sign up, sign in, log out
+•	Users can use a demo login to try the site
+•	Users can't use certain features without logging in (liking videos/comments, making comments, subscribing, uploading/streaming video)
+3. Videos (9/23/2020)
+•	Logged in users can upload videos
+•	All users can view recommended videos on home page
+•	Logged in users can edit/delete existing videos
+4. User Experience (9/24/2020)
+•	Logged in users can leave comments and likes on other videos
+•	Logged in users can subscribe to other users
+5. Dashboard and Profile (9/26/2020)
+•	Logged in users have their own customizable profile of personal information/videos etc.
+•	Users can view profiles
+•	Logged in users have a customizable dashboard to get specific recommended videos
+6. Search Videos/Streaming (9/29/2020)
+•	Users can search for videos through text to see videos pertaining to search
+•	Users can search for other users through text to see that user’s channel
+•	Users can live-stream video for other users to watch
+7. Production README (9/31/2020)
+
