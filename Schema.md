@@ -18,6 +18,7 @@
 | title       | string    | not null                       |
 | description | text      | not null                       |
 | uploader_id | integer   | not null, indexed, foreign key |
+| comment_id  | integer   | indexed, foreign key           |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
