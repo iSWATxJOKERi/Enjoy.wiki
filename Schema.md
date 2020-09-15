@@ -34,7 +34,6 @@
 | column name       | data type | details                        |
 |-------------------|-----------|--------------------------------|
 | id                | integer   | not null, primary key          |
-| title             | string    | not null                       |
 | body              | text      | not null                       |
 | commenter_id      | integer   | not null, indexed, foreign key |
 | parent_comment_id | integer   |                                |
