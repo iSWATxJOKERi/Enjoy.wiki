@@ -31,15 +31,16 @@
 | updated_at  | datetime  | not null                       |
 
 # Comments
-| column name  | data type | details                        |
-|--------------|-----------|--------------------------------|
-| id           | integer   | not null, primary key          |
-| title        | string    | not null                       |
-| body         | text      | not null                       |
-| commenter_id | integer   | not null, indexed, foreign key |
-| video_id     | integer   | not null, indexed, foreign key |
-| created_at   | datetime  | not null                       |
-| updated_at   | datetime  | not null                       |
+| column name       | data type | details                        |
+|-------------------|-----------|--------------------------------|
+| id                | integer   | not null, primary key          |
+| title             | string    | not null                       |
+| body              | text      | not null                       |
+| commenter_id      | integer   | not null, indexed, foreign key |
+| parent_comment_id | integer   |                        |
+| video_id          | integer   | not null, indexed, foreign key |
+| created_at        | datetime  | not null                       |
+| updated_at        | datetime  | not null                       |
 
 # Comment Likes
 | column name  | data type | details                        |
