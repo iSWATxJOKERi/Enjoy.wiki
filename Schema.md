@@ -36,7 +36,7 @@
 | id                | integer   | not null, primary key          |
 | body              | text      | not null                       |
 | commenter_id      | integer   | not null, indexed, foreign key |
-| parent_comment_id | integer   |                                |
+| parent_comment_id | integer   | indexed                        |
 | video_id          | integer   | not null, indexed, foreign key |
 | created_at        | datetime  | not null                       |
 | updated_at        | datetime  | not null                       |
