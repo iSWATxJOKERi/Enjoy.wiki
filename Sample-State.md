@@ -4,31 +4,35 @@
       videos: {
         1: {
           id: 1,
-          title: "Blue Jeans"
+          title: "Blue Jeans",
           description: "Music in this video:
                         Song   Blue Jeans (Album Version - Remastered)
                         Artist Lana Del Rey",
           uploader_id: 1,
+          comments: [1, 2]
         },
         2: {
             id: 2,
-            title: "Bel-Air"
+            title: "Bel-Air",
             description: "Music in this video:
                           Song   Bel-Air (Album Version - Remastered)
                           Artist Lana Del Rey",
             uploader_id: 1,
+            comments: []
         },
         3: {
             id: 3,
-            title: "CORNER TAKEN QUICKLY"
+            title: "CORNER TAKEN QUICKLY",
             description: "Trent Alexander-Arnold and Divock Origi bamboozle Barcelona in the Champions League Semi-final 2019"
             uploader_id: 1,
+            comments: []
         }
         4: {
             id: 4,
-            title: "BFH Quickscoping Montage"
+            title: "BFH Quickscoping Montage",
             description: "Quickscoping in Battlefield Hardline"
             uploader_id: 2,
+            comments: [3]
         }
       },
       users: {
@@ -36,7 +40,7 @@
           id: 1,
           username: "A$AP Rocky",
           email: "bigdog@aol.com",
-          uploaded_videos: [1, 2, 3] ,
+          uploaded_videos: [1, 2, 3],
           subscribers: [2]     
         },
         2: {
@@ -52,6 +56,7 @@
             id: 1,
             body: "She needs a grammy :'(",
             commenter_id: 2,
+            parent_comment_id: null,
             video_id: 1
         },
           2: {
@@ -65,20 +70,27 @@
             id: 3,
             body: "Damn boy, you dum nice",
             commenter_id: 1,
+            parent_comment_id: null,
             video_id: 4
           }
       },
       video_likes: {
           1: {
-            likers: [2]
-          }
-          4: {
-            likers: [1]
+            1: {
+                likers: [2]
+              }
+          },
+          2: {
+            4: {
+                likers: [1]
+              }
           }
       },
       comment_likes: {
           1: {
-              Likers: [1]
+            1: {
+                Likers: [1]
+            }
           }
       }
     },
@@ -90,4 +102,3 @@
     session: { currentUserId: 1 }
 }
 ```
-  
