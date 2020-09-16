@@ -23,23 +23,23 @@
 * `POST /api/videos/:id/comments` - creates a comment on the video page
 * `GET /api/videos/:id/comments/:id` - returns specified video show page displaying information pertaining to that video
 * `PATCH /api/videos/:id/comments/:id` - edit a comment
-* `DELETE /api/video/:id/comments/:id` - delete a comment
+* `DELETE /api/videos/:id/comments/:id` - delete a comment
 
 **video likes**(?)
 * `POST /api/videos/:id/video_likes` - creates a like on the video page
-* `DELETE /api/video/:id/video_likes/:id` - delete a like
+* `DELETE /api/videos/:id/video_likes/:id` - delete a like
 
 **comment likes**(?)
 * `POST /api/videos/:id/comments/:id/comment_likes` - creates a like on the comment on the video page
-* `DELETE /api/video/:id/comments/:id/comment_likes/:id` - delete a like on the comment on the video page
+* `DELETE /api/videos/:id/comments/:id/comment_likes/:id` - delete a like on the comment on the video page
 
 **video dislikes**(?)
 * `POST /api/videos/:id/video_dislikes` - creates a dislike on the video page
-* `DELETE /api/video/:id/video_dislikes/:id` - delete a dislike
+* `DELETE /api/videos/:id/video_dislikes/:id` - delete a dislike
 
 **comment dislikes**(?)
 * `POST /api/videos/:id/comments/:id/comment_dislikes` - creates a dislike on the comment on the video page
-* `DELETE /api/video/:id/comments/:id/comment_dislikes/:id` - delete a dislike on the comment on the video page
+* `DELETE /api/videos/:id/comments/:id/comment_dislikes/:id` - delete a dislike on the comment on the video page
 
 
 
