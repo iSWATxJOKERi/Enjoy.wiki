@@ -103,6 +103,9 @@
           }
       },
     },
+    ui: {
+    loading: true/false
+    },
     errors: {
       login: ["Incorrect username/password combination"],
       uploadVideoForm: ["All parts of the video form are required to be filled"],
