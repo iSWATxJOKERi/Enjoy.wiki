@@ -20,17 +20,19 @@ Enjoy, a YouTube clone, is an online video-sharing platform where users can crea
 7. Search (9/26/2020)
 •	Users can search for videos 
 8. BONUS - Dashboard and Profile (9/28/2020)
-•	Logged in users have their own customizable profile of personal information/videos etc.
-•	Users can view profiles
-•	Logged in users have a customizable dashboard to get specific recommended videos
+•	Logged in users have their own customizable profile of personal information(username/videos/icon/about section)
+•	Users can view other profiles
 10. BONUS - Subscribe to Channels (9/30/2020)
 •	Logged in users can subscribe/unsubscribe to other users
 11. BONUS - Likes/Dislikes for comments (9/30/2020)
 •	Logged in users can put likes and dislikes on comments
 •	Logged in users can remove likes and dislikes from comments
-12. BONUS - Search Videos/Streaming (10/2/2020)
+12. BONUS - Search for other users (10/1/2020)
 •	Users can search for channels through text to see users' channels pertaining to search
+13. BONUS - Streaming (10/2/2020)
 •	Logged in users can live-stream video for other users to watch
+13. BONUS - Customizable dashboard for logged in users (10/5/2020)
+•	Logged in users have a customizable dashboard to get specific recommended videos for what they like to watch
 
 
 
