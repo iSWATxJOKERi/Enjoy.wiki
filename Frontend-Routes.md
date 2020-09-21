@@ -11,27 +11,30 @@ Our components are organized as follows:
 The following routes, defined in App, will render components between SideBar, NavBar and Footer.
 
 *     /
-        * Splash
+         * Splash
 *     /login
-        * SessionForm
+         * SessionForm
+                * SessionContainer
 *     /signup
-        * SessionForm
+         * SessionForm
+                * SessionContainer
 *     /videos
-        * VideoIndex
-            * VideoIndexItem
+         * VideoIndexItems
+*     /videos/:videoId
+         * VideoShowContainer
+            	* VideoIndexItem
+		* UpNextContainer
+			*VideoIndexItems
+		* CommentsContainer
+			*CommentsEditContainer
+			*CommentsCreate
+			*CommentsForm
+		* LikesContainer
 *     /users/:userId
         * ProfileComponent
-        * VideoIndex
-            * VideoIndexItem
-        * CommentIndex
-            * CommentIndexItem
-        * LikeIndex
-            * LikeIndexItem
-        * SubscribeIndex
-            * SubscribeIndexItem
-*     /videos/new
-        * VideoUploadForm
-*     /videos/:videoId
-        * VideoShow
-*     /videos/:videoId/edit
-        * VideoEditForm
+                * VideoIndexItems
+                * SubscribeIndexItem
+
+All pages will have the NavBar which includes the SearchBar, and the SideBar.
+        
+
