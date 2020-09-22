@@ -25,9 +25,10 @@
 | id                  | integer   | not null, primary key          |
 | likeable_id         | big int   | not null, indexed, foreign key |
 | likeable_type       | integer   | not null, indexed, foreign key |
+| type                | string    | not null, indexed              | 
 | created_at          | datetime  | not null                       |
 | updated_at          | datetime  | not null                       |
-INDEX - [likeable_id, likeable_type] 
+INDEX - [likeable_id, likeable_type], type
 
 # Comments - has many likes as likeable/has many dislikes as dislikeable
 | column name       | data type | details                        |
@@ -39,16 +40,6 @@ INDEX - [likeable_id, likeable_type]
 | video_id          | integer   | not null, indexed, foreign key |
 | created_at        | datetime  | not null                       |
 | updated_at        | datetime  | not null                       |
-
-# Dislikes - belongs to dislikeable, polymorphic true
-| column name                | data type | details                        |
-|----------------------------|-----------|--------------------------------|
-| id                         | integer   | not null, primary key          |
-| dislikeable_id             | integer   | not null, indexed, foreign key |
-| dislikeable_type           | integer   | not null, indexed, foreign key |
-| created_at                 | datetime  | not null                       |
-| updated_at                 | datetime  | not null                       |
-INDEX - [dislikeable_id, dislikeable_type]
 
 # Subcribers(BONUS)
 | column name   | data type | details                        |
