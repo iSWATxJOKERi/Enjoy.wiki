@@ -22,16 +22,16 @@
 **comments**(?)
 * `POST /api/videos/:id/comments` - creates a comment on the video page
 * `GET /api/videos/:id/comments` - grabs all comments for that video
-* `PATCH /api/comments/:id` - edit a comment
-* `DELETE /api/comments/:id` - delete a comment
+* `PATCH /api/videos/:id/comments` - edit a comment
+* `DELETE /api/videos/:id/comments` - delete a comment
 
 **Likes**(?)
 * `POST /api/videos/:id/likes` - creates a like on the video page
-* `DELETE /api/likes/:id` - delete a like
+* `DELETE /api/videos/:id/likes` - delete a like
 
 **Dislikes**(?)
 * `POST /api/videos/:id/dislikes` - creates a dislike on the video page
-* `DELETE /api/dislikes/:id` - delete a dislike
+* `DELETE /api/videos/:id/dislikes` - delete a dislike
 
 
 
