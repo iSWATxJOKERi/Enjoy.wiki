@@ -29,11 +29,6 @@
 * `POST /api/videos/:id/likes` - creates a like on the video page
 * `DELETE /api/videos/:id/likes` - delete a like
 
-**Dislikes**(?)
-* `POST /api/videos/:id/dislikes` - creates a dislike on the video page
-* `DELETE /api/videos/:id/dislikes` - delete a dislike
-
-
 
 
 
