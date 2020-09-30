@@ -57,14 +57,16 @@
           username: "A$AP Rocky",
           email: "bigdog@aol.com",
           uploaded_videos: [1, 2, 3],
-          subscribers: 1     
+          subscribers: 1
+          liked_videos: [1,2,3]
         },
         2: {
             id: 2,
             username: "iSWATxJOKERi",
             email: "iswatxjokeri@gmail.com",
             uploaded_videos: [4],
-            subscribers: 1
+            subscribers: 1,
+            liked_videos: [3]
         }
       },
       comments: {
